@@ -1,0 +1,10 @@
+fastapi==0.128.0
+uvicorn==0.40.0
+psycopg[binary]==3.3.2
+psycopg-pool==3.3.0
+pydantic==2.12.5
+pydantic-settings==2.13.1
+python-dotenv==1.2.1
+python-jose==3.5.0
+passlib[argon2]==1.7.4
+email-validator==2.3.0
