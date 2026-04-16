@@ -237,12 +237,12 @@ Latest local verification for this repo:
 
 ### Tested Endpoints
 
-![Swagger Tests](assets/swagger-endpoints-tests-result.png)
+![Swagger Tests](assets/swagger-tests-result.png)
 
 ### Test Suite (Pytest)
 
-![Pytest Results - Part 1](assets/pytest-test-1.png)
-![Pytest Results - Part 2](assets/pytest-test-2.png)
+![Pytest Results - Part 1](assets/pytest-test-1.PNG)
+![Pytest Results - Part 2](assets/pytest-test-2.PNG)
 
 ## What's Included
 
