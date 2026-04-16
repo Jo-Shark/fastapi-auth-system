@@ -24,7 +24,7 @@ async def lifespan(_: FastAPI):
         close_connection_pool()
 
 
-app = FastAPI(title="Backend FastAPI", lifespan=lifespan)
+app = FastAPI(title="FastAPI Auth System", lifespan=lifespan)
 
 
 @app.get("/health", tags=["Health"])
